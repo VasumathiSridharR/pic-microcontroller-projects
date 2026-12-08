@@ -1,0 +1,48 @@
+MPLINK 4.49, Linker
+Linker Map File - Created Wed Dec 09 00:09:49 2026
+
+                                 Section Info
+                  Section       Type    Address   Location Size(Bytes)
+                ---------  ---------  ---------  ---------  ---------
+                   .org_0       code   0x000000    program   0x000032
+                   .cinit    romdata   0x000019    program   0x000004
+      .config_2007_MAIN.O       code   0x002007    program   0x000002
+
+
+
+                              Program Memory Usage 
+                               Start         End      
+                           ---------   ---------      
+                            0x000000    0x00001a      
+                            0x002007    0x002007      
+            28 out of 8454 program addresses used, program memory utilization is 0%
+
+
+
+                              Symbols - Sorted by Name
+                     Name    Address   Location    Storage File                     
+                ---------  ---------  ---------  --------- ---------                
+              DELAY_500MS   0x00000c    program     static D:\Projects\git-repositories\pic-microcontroller-projects\MPLAB\AssemblyLanguage\PIC16F877A\LedBlinkUsingAssembly\main.asm
+               INITIALIZE   0x000001    program     static D:\Projects\git-repositories\pic-microcontroller-projects\MPLAB\AssemblyLanguage\PIC16F877A\LedBlinkUsingAssembly\main.asm
+               INNER_LOOP   0x000012    program     static D:\Projects\git-repositories\pic-microcontroller-projects\MPLAB\AssemblyLanguage\PIC16F877A\LedBlinkUsingAssembly\main.asm
+                  LED_OFF   0x000009    program     static D:\Projects\git-repositories\pic-microcontroller-projects\MPLAB\AssemblyLanguage\PIC16F877A\LedBlinkUsingAssembly\main.asm
+                   LED_ON   0x000007    program     static D:\Projects\git-repositories\pic-microcontroller-projects\MPLAB\AssemblyLanguage\PIC16F877A\LedBlinkUsingAssembly\main.asm
+                     MAIN   0x000007    program     static D:\Projects\git-repositories\pic-microcontroller-projects\MPLAB\AssemblyLanguage\PIC16F877A\LedBlinkUsingAssembly\main.asm
+              MIDDLE_LOOP   0x000010    program     static D:\Projects\git-repositories\pic-microcontroller-projects\MPLAB\AssemblyLanguage\PIC16F877A\LedBlinkUsingAssembly\main.asm
+               OUTER_LOOP   0x00000e    program     static D:\Projects\git-repositories\pic-microcontroller-projects\MPLAB\AssemblyLanguage\PIC16F877A\LedBlinkUsingAssembly\main.asm
+
+
+
+                              Symbols - Sorted by Address
+                     Name    Address   Location    Storage File                     
+                ---------  ---------  ---------  --------- ---------                
+               INITIALIZE   0x000001    program     static D:\Projects\git-repositories\pic-microcontroller-projects\MPLAB\AssemblyLanguage\PIC16F877A\LedBlinkUsingAssembly\main.asm
+                   LED_ON   0x000007    program     static D:\Projects\git-repositories\pic-microcontroller-projects\MPLAB\AssemblyLanguage\PIC16F877A\LedBlinkUsingAssembly\main.asm
+                     MAIN   0x000007    program     static D:\Projects\git-repositories\pic-microcontroller-projects\MPLAB\AssemblyLanguage\PIC16F877A\LedBlinkUsingAssembly\main.asm
+                  LED_OFF   0x000009    program     static D:\Projects\git-repositories\pic-microcontroller-projects\MPLAB\AssemblyLanguage\PIC16F877A\LedBlinkUsingAssembly\main.asm
+              DELAY_500MS   0x00000c    program     static D:\Projects\git-repositories\pic-microcontroller-projects\MPLAB\AssemblyLanguage\PIC16F877A\LedBlinkUsingAssembly\main.asm
+               OUTER_LOOP   0x00000e    program     static D:\Projects\git-repositories\pic-microcontroller-projects\MPLAB\AssemblyLanguage\PIC16F877A\LedBlinkUsingAssembly\main.asm
+              MIDDLE_LOOP   0x000010    program     static D:\Projects\git-repositories\pic-microcontroller-projects\MPLAB\AssemblyLanguage\PIC16F877A\LedBlinkUsingAssembly\main.asm
+               INNER_LOOP   0x000012    program     static D:\Projects\git-repositories\pic-microcontroller-projects\MPLAB\AssemblyLanguage\PIC16F877A\LedBlinkUsingAssembly\main.asm
+
+
